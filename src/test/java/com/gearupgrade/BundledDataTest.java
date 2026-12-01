@@ -69,6 +69,39 @@ public class BundledDataTest
 		}
 	}
 
+	/**
+	 * Every Fractured Archive boss gets the raid's own melee, ranged and magic
+	 * tables, so a misspelt group never drops a boss back to the general ladder.
+	 */
+	@Test
+	public void fracturedArchiveBossesUseTheRaidTables() throws Exception
+	{
+		final Type type = new TypeToken<List<Monster>>()
+		{
+		}.getType();
+		final List<Monster> monsters = load("monsters.json", type);
+		final BisRepository repo = new BisRepository(gson);
+		repo.load();
+
+		int bosses = 0;
+		for (Monster monster : monsters)
+		{
+			if (!"The Fractured Archive".equals(monster.getGroup()))
+			{
+				continue;
+			}
+			bosses++;
+			for (GearView view : new GearView[]{GearView.MELEE_RECOMMENDED, GearView.RANGED_RECOMMENDED, GearView.MAGIC_RECOMMENDED})
+			{
+				final BisSetup setup = repo.find(monster.getName(), monster.getGroup(), view);
+				assertNotNull(monster.getName() + " has no " + view + " table", setup);
+				assertEquals(monster.getName() + " " + view + " fell through to another table",
+					"The Fractured Archive", setup.getGroup());
+			}
+		}
+		assertEquals("all eight Fractured Archive bosses", 8, bosses);
+	}
+
 	@Test
 	public void bisJsonParsesAndUsesRealSlotNames() throws Exception
 	{

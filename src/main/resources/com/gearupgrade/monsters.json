@@ -1415,5 +1415,224 @@
         "reason": "Zulrah has a 50% elemental weakness to fire, so fire spells perform unusually well here."
       }
     ]
+  },
+  {
+    "name": "Archive Guardian", "preferredStyle": "RANGED",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 1100,
+    "defenceLevel": 260, "magicLevel": 250,
+    "dstab": 120, "dslash": 110, "dcrush": 20, "dmagic": 130, "drange": 120,
+    "verified": true,
+    "attributes": ["flying"],
+    "weaknessElement": "fire",
+    "weaknessPercent": 80,
+    "immunities": ["poison", "venom", "freeze", "Ancient Magicks"],
+    "requiredStyles": ["RANGED", "MELEE"],
+    "forms": [
+      {
+        "name": "Flying",
+        "dstab": 120, "dslash": 110, "dcrush": 20, "dmagic": 130, "drange": 120,
+        "note": "Only halberds reach it in the air, so this is the ranged window: Ascension crossbows, then the Twisted bow. Heavy ranged defence is +50."
+      },
+      {
+        "name": "Grounded",
+        "dstab": 120, "dslash": 90, "dcrush": 20, "dmagic": 50, "drange": 115,
+        "note": "Once its shield breaks it stays down for 34 ticks (about 20 seconds). Melee it with crush (Obligator, Scythe), and the 80% fire weakness applies only now."
+      }
+    ],
+    "notes": [
+      {
+        "item": "Ranged in the air, crush on the ground",
+        "reason": "Crush defence is +20 and heavy ranged +50, against +110 slash and +120 stab. Its Defence drops and Magic rises as it takes damage while grounded."
+      },
+      {
+        "item": "Tonalztics of Ralos",
+        "reason": "Four special attacks take its Defence from 260 to the 156 cap."
+      },
+      {
+        "item": "Serpentine helm",
+        "reason": "Mushroom explosions poison you and disable run. The helm prevents both, though it does not reduce the damage."
+      }
+    ]
+  },
+  {
+    "name": "Ezekiel", "preferredStyle": "MELEE",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 3000,
+    "defenceLevel": 200, "magicLevel": 200,
+    "dstab": 150, "dslash": 90, "dcrush": 35, "dmagic": 200, "drange": 370,
+    "verified": true,
+    "weaknessElement": "earth",
+    "weaknessPercent": 25,
+    "immunities": ["poison", "venom", "cannons"],
+    "notes": [
+      {
+        "item": "Crush melee",
+        "reason": "Crush defence is +35 against +320 heavy and +445 light ranged. You move a lot to position him and dodge lightning, so slower weapons tend to do better."
+      },
+      {
+        "item": "Enrage specials",
+        "reason": "Zaryte crossbow, then Dragon claws, Burning claws or the Abyssal bludgeon to finish the enrage phase."
+      }
+    ]
+  },
+  {
+    "name": "Bork", "preferredStyle": "MELEE",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 1650,
+    "defenceLevel": 300, "magicLevel": 90,
+    "dstab": 140, "dslash": 130, "dcrush": 10, "dmagic": 300, "drange": 50,
+    "verified": true,
+    "weaknessElement": "earth",
+    "weaknessPercent": 40,
+    "immunities": ["poison", "venom", "cannons", "freeze"],
+    "alternativeStyles": ["MELEE", "RANGED"],
+    "notes": [
+      {
+        "item": "Hit him while he is stunned",
+        "reason": "Crush defence is +10 and heavy ranged +5. The Obligator leads, and Ascension crossbows beat the Scythe, which is much worse when he is not stunned."
+      },
+      {
+        "item": "The Smorks",
+        "reason": "Below 100 Defence: Obligator, then Ascension crossbows or the blowpipe, then the Twisted bow."
+      },
+      {
+        "item": "Elder maul",
+        "reason": "Two hits drain his Defence from 300 to the 180 cap."
+      }
+    ]
+  },
+  {
+    "name": "Moia", "preferredStyle": "RANGED",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 1900,
+    "defenceLevel": 195, "magicLevel": 350,
+    "dstab": 20, "dslash": 110, "dcrush": 15, "dmagic": 30, "drange": 120,
+    "verified": true,
+    "weaknessElement": "air",
+    "weaknessPercent": 80,
+    "requiredStyles": ["RANGED", "MELEE"],
+    "notes": [
+      {
+        "item": "Twisted bow, then melee once enraged",
+        "reason": "Magic level 350 makes the Twisted bow the ranged pick. Melee (Obligator, Scythe) is only recommended once she is enraged. Crush is +15 and light ranged +60, so the blowpipe beats the Ascension crossbows."
+      },
+      {
+        "item": "Air spells",
+        "reason": "80% weak to air, and magic defence is only +30."
+      }
+    ]
+  },
+  {
+    "name": "Dreadnoth the Jellied", "preferredStyle": "RANGED",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 2100,
+    "defenceLevel": 125, "magicLevel": 220,
+    "dstab": 15, "dslash": 20, "dcrush": 5, "dmagic": 20, "drange": 80,
+    "verified": true,
+    "attributes": ["demon"],
+    "weaknessElement": "fire",
+    "weaknessPercent": 85,
+    "immunities": ["poison", "cannons"],
+    "requiredStyles": ["RANGED", "MAGIC"],
+    "notes": [
+      {
+        "item": "Defence can reach 0",
+        "reason": "There is no cap on Defence drains here. Ascension crossbows and the blowpipe lead before the enrage; the Obligator is not recommended until then because of its melee damage and positioning."
+      },
+      {
+        "item": "Bring a freeze",
+        "reason": "Magic is used to freeze Dreadnoth. It is a demon and 85% weak to fire, so demonbane and fire spells both apply."
+      }
+    ]
+  },
+  {
+    "name": "Dagon'hai Elder", "preferredStyle": "RANGED",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 640,
+    "defenceLevel": 100, "magicLevel": 290,
+    "dstab": 50, "dslash": 50, "dcrush": 50, "dmagic": 100, "drange": 80,
+    "verified": true,
+    "immunities": ["poison", "venom", "cannons"],
+    "requiredStyles": ["RANGED", "MAGIC"],
+    "notes": [
+      {
+        "item": "The Dagon'hai trio",
+        "reason": "The elder fights alongside two monks. Defence can be drained to 0 here. Venator bow is best when the elder stands next to a monk, so its ricochet hits both; otherwise the Twisted bow, then Ascension crossbows."
+      },
+      {
+        "item": "Elemental spells to interrupt",
+        "reason": "Magic is used to interrupt their elemental channel, so bring a staff switch."
+      }
+    ]
+  },
+  {
+    "name": "Xarth", "preferredStyle": "MELEE",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 2450,
+    "defenceLevel": 170, "magicLevel": 350,
+    "dstab": 60, "dslash": 105, "dcrush": 20, "dmagic": 205, "drange": 230,
+    "verified": true,
+    "attributes": ["demon"],
+    "weaknessElement": "water",
+    "weaknessPercent": 85,
+    "immunities": ["poison", "venom", "cannons"],
+    "requiredStyles": ["MELEE", "RANGED", "MAGIC"],
+    "notes": [
+      {
+        "item": "Crush melee",
+        "reason": "Crush defence is +20. The Obligator, then the Scythe, then Emberlight set to stab, the Twisted bow or Ascension crossbows. Xarth is a demon, so demonbane applies."
+      },
+      {
+        "item": "Corpse binding",
+        "reason": "Magic is used to freeze Xarth's corpses, and water spells hit Xarth 85% harder."
+      }
+    ]
+  },
+  {
+    "name": "Ocellus", "preferredStyle": "MELEE",
+    "group": "The Fractured Archive",
+    "tier": "Master",
+    "hitpoints": 2500,
+    "defenceLevel": 215, "magicLevel": 350,
+    "dstab": 150, "dslash": 95, "dcrush": 60, "dmagic": 100, "drange": 135,
+    "verified": true,
+    "attributes": ["demon"],
+    "immunities": ["poison", "venom", "cannons"],
+    "requiredStyles": ["MELEE", "RANGED"],
+    "forms": [
+      {
+        "name": "Phase 1",
+        "dstab": 150, "dslash": 95, "dcrush": 60, "dmagic": 100, "drange": 135,
+        "note": "Obligator, then Ascension crossbows, the Twisted bow or the blowpipe."
+      },
+      {
+        "name": "Phase 2",
+        "dstab": 150, "dslash": 120, "dcrush": 10, "dmagic": 100, "drange": 110,
+        "note": "1,000 hitpoints. The wiki's picks are all ranged: Twisted bow, then the Zaryte crossbow."
+      },
+      {
+        "name": "Phases 3 and 4",
+        "dstab": 150, "dslash": 100, "dcrush": 30, "dmagic": 200, "drange": 250,
+        "note": "5,250 hitpoints and very weak to crush: Obligator, then the Scythe. Ranged and magic defence drop during Untether and all of phase 4, where the Twisted bow and Ascension crossbows take over."
+      }
+    ],
+    "notes": [
+      {
+        "item": "The final boss, always fought",
+        "reason": "Ocellus is the last boss of every run and is extremely weak to crush, with several close-quarters mechanics in the final phase. Ocellus is a demon in phases 1 and 3, so demonbane applies."
+      },
+      {
+        "item": "Void rifts",
+        "reason": "Without a ranged switch to one-shot Void Rifts, Earth Surge with at least 9% magic damage does the job as well as the Twisted bow."
+      }
+    ]
   }
 ]
